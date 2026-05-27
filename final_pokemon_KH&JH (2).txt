@@ -1,0 +1,237 @@
+#Khalil H and Jeremy H
+#init
+import random
+import time
+#functions
+def stage1():
+    print((r"             _.--\"\"`-..\n"))
+    print((r"           ,'          `.\n"))
+    print((r"         ,'          __  `.\n"))
+    print((r"        /|          \" __   \\\n"))
+    print((r"       , |           / |.   .\n"))
+    print((r"       |,'          !_.'|   |\n"))
+    print((r"     ,'             '   |   |\n"))
+    print((r"    /              |`--'|   |\n"))
+    print((r"   |                `---'   |\n"))
+    print((r"    .   ,                   |                       ,\".\n"))
+    print((r"     ._     '           _'  |                    , ' \\ `\n"))
+    print((r" `.. `.`-...___,...---\"\"    |       __,.        ,`\"   L,|\n"))
+    print((r" |, `- .`._        _,-,.'   .  __.-'-. /        .   ,    \\\n"))
+    print(("-:..     `. `-..--_.,.<       `\"      / `.        `-/ |   .\n"))
+    print((r" `,         \"\"\"\"'     `.              ,'         |   |  ',,\n"))
+    print((r"   `.      '            '            /          '    |'. |/\n"))
+    print((r"     `.   |              \\       _,-'           |       ''\n"))
+    print((r"       `._'               \\   '\"\\                .      |\n"))
+    print((r"          |                '     \\                `._  ,'\n"))
+    print((r"          |                 '     \\                 .'|\n"))
+    print((r"          |                 .      \\                | |\n"))
+    print((r"          |                 |       L              ,' |\n"))
+    print((r"          `                 |       |             /   '\n"))
+    print((r"           \\                |       |           ,'   /\n"))
+    print((r"         ,' \\               |  _.._ ,-..___,..-'    ,'\n"))
+    print((r"        /     .             .      `!             ,j'\n"))
+    print((r"       /       `.          /        .           .'/\n"))
+    print((r"      .          `.       /         |        _.'.'\n"))
+    print((r"       `.          7`'---'          |------\"'_.'\n"))
+    print((r"      _,.`,_     _'                ,''-----\"'\n"))
+    print((r"  _,-_    '       `.     .'      ,\\\n"))
+    print((r"  -\" /`.         _,'     | _  _  _.|\n"))
+    print((r"   \"\"--'---\"\"\"\"\"'        `' '! |! /\n"))
+    print((r"                           `\" \" -' mh\n"))
+    print(("\n"))
+    print(("\n"))
+def stage2():
+    print((r"                     ,-'`\\\n"))
+    print((r"                 _,\"'    j\n"))
+    print((r"          __....+       /               .\n"))
+    print((r"      ,-'\"             /               ; `-._.'.\n"))
+    print((r"     /                (              ,'       .'\n"))
+    print((r"    |            _.    \\             \\   ---._ `-.\n"))
+    print((r"    ,|    ,   _.'  Y    \\             `- ,'   \\   `.`.\n"))
+    print((r"    l'    \\ ,'._,\\ `.    .              /       ,--. l\n"))
+    print((r" .,-        `._  |  |    |              \\       _   l .\n"))
+    print((r"/              `\"--'    /              .'       ``. |  )\n"))
+    print((".\\    ,                 |                .        \\ `. '\n"))
+    print(("`.                .     |                '._  __   ;. \\'\n"))
+    print((r" `-..--------...'       \\                  `'  `-\"'.  \\\n"))
+    print((r"     `......___          `._                        |  \\\n"))
+    print((r"              /`            `..                     |   .\n"))
+    print((r"             /|                `-.                  |    L\n"))
+    print((r"            / |               \\   `._               .    |\n"))
+    print((r"          ,'  |,-\"-.   .       .     `.            /     |\n"))
+    print((r"        ,'    |     '   \\      |       `.         /      |\n"))
+    print((r"      ,'     /|       \\  .     |         .       /       |\n"))
+    print((r"    ,'      / |        \\  .    +          \\    ,'       .'\n"))
+    print((r"   .       .  |         \\ |     \\          \\_,'        / j\n"))
+    print((r"   |       |  L          `|      .          `        ,' '\n"))
+    print((r"   |    _. |   \\          /      |           .     .' ,'\n"))
+    print((r"   |   /  `|    \\        .       |  /        |   ,' .'\n"))
+    print((r"   |   ,-..\\     -.     ,        | /         |,.' ,'\n"))
+    print((r"   `. |___,`    /  `.   /`.       '          |  .'\n"))
+    print((r"     '-`-'     j     ` /.\"7-..../|          ,`-'\n"))
+    print((r"               |        .'  / _/_|          .\n"))
+    print((r"               `,       `\"'/\"'    \\          `.\n"))
+    print((r"                 `,       '.       `.         |\n"))
+    print((r"            __,.-'         `.        \\'       |\n"))
+    print((r"           /_,-'\\          ,'        |        _.\n"))
+    print((r"            |___.---.   ,-'        .-':,-\"`\\,' .\n"))
+    print((r"                 L,.--\"'           '-' |  ,' `-.\\\n"))
+    print((r"                                       `.' mh\n"))
+def stage3():
+    print((r"                .\"-,.__\n"))
+    print((r"                `.     `.  ,\n"))
+    print((r"             .--'  .._,'\"-' `.\n"))
+    print((r"            .    .'         `'\n"))
+    print((r"            `.   /          ,'\n"))
+    print((r"              `  '--.   ,-\"'\n"))
+    print((r"               `\"`   |  \\\n"))
+    print((r"                  -. \\, |\n"))
+    print((r"                   `--Y.'      ___.\n"))
+    print((r"                        \\     L._, \\\n"))
+    print((r"              _.,        `.   <  <\\                _\n"))
+    print((r"            ,' '           `, `.   | \\            ( `\n"))
+    print((r"         ../, `.            `  |    .\\`.           \\ \\_\n"))
+    print((r"        ,' ,..  .           _.,'    ||\\l            )  '\".\n"))
+    print((r"       , ,'   \\           ,'.-.`-._,'  |           .  _._`.\n"))
+    print((r"     ,' /      \\ \\        `' ' `--/   | \\          / /   ..\\\n"))
+    print((r"   .'  /        \\ .         |\\__ - _ ,'` `        / /     `.`.\n"))
+    print((r"   |  '          ..         `-...-\"  |  `-'      / /        . `.\n"))
+    print((r"   | /           |L__           |    |          / /          `. `.\n"))
+    print((r"  , /            .   .          |    |         / /             ` `\n"))
+    print((r" / /          ,. ,`._ `-_       |    |  _   ,-' /               ` \\\n"))
+    print((r"/ .           \\\"`_/. `-_ \\_,.  ,'    +-' `-'  _,        ..,-.    \\`.\n"))
+    print((".  '         .-f    ,'   `    '.       \\__.---'     _   .'   '     \\ \\\n"))
+    print(("' /          `.'    l     .' /          \\..      ,_|/   `.  ,'`     L`\n"))
+    print(("|'      _.-\"\"` `.    \\ _,'  `            \\ `.___`.'\"`-.  , |   |    | \\\n"))
+    print(("||    ,'      `. `.   '       _,...._        `  |    `/ '  |   '     .|\n"))
+    print(("||  ,'          `. ;.,.---' ,'       `.   `.. `-'  .-' /_ .'    ;_   ||\n"))
+    print(("|| '              V      / /           `   | `   ,'   ,' '.    !  `. ||\n"))
+    print(("||/            _,-------7 '              . |  `-'    l         /    `||\n"))
+    print((". |          ,' .-   ,' ||               | .-.        `.      .'     ||\n"))
+    print((r"`'        ,'    `\".'    |               |    `.        '. -.'       `'\n"))
+    print((r"         /      ,'      |               |,'    \\-.._,.'/'\n"))
+    print((r"         .     /        .               .       \\    .''\n"))
+    print((r"       .`.    |         `.             /         :_,'.'\n"))
+    print((r"         \\ `...\\   _     ,'-.        .'         /_.-'\n"))
+    print((r"          `-.__ `,  `'   .  _.>----''.  _  __  /\n"))
+    print((r"               .'        /\"'          |  \"'   '_\n"))
+    print((r"              /_|.-'\\ ,\".             '.'`__'-( \\\n"))
+    print((r"                / ,\"'\"\\,'               `/  `-.|\" mh\n"))
+def train():
+    global level
+    global day
+    level=level+1
+    print(f"{name} did an intense workout. {name} is now level {level}")
+    day=day+1
+def info():
+    global level
+    global name
+    global name2
+    if 4>level>2:
+        stage2()
+    elif level>=5:
+        stage3()
+    else:
+        stage1()
+    print(f"This is {name}{name2} your level {level} pokemon")
+def evolve():
+    global level
+    global name
+    global name2
+    if level==3:
+        name2="(Charmeleon)"
+    elif level==5:
+        name2="(Charizard)"
+    print(f"Your pokemon is evolving into a {name}{name2}!!!")
+def battle():
+    global name1
+    global name2
+    global level
+    global wintrack
+    global losetrack
+    battlenum=random.randint(0,100)
+    if battlenum>70:
+        print("Oh no! You lost the battle. Try again later maybe!")
+        losetrack=losetrack+1
+    elif battlenum<70:
+        print(f"You did it! {name}{name2} won the battle and gained two levels!")
+        level=level+2
+        wintrack=wintrack+1
+def boss():
+
+    global name1
+    global name2
+    global level
+    global wintrack
+    global losetrack
+    if 4>level>2:
+        battlenum=random.randint(0,100)
+        if battlenum>60:
+            print("Oh no! You lost the battle. Try leveling up and coming back later!")
+            losetrack=losetrack+1
+        elif battlenum<60:
+            print(f"You did it! {name}{name2} won the battle and defeated the masters!")
+            wintrack=wintrack+1
+    elif level>=5:
+        battlenum=random.randint(0,100)
+        if battlenum>90:
+            print("Oh no! You lost the battle. Try leveling up and coming back later!")
+            losetrack=losetrack+1
+        elif battlenum<90:
+                print(f"You did it! {name}{name2} won the battle and defeated the master!")
+                wintrack=wintrack+1
+    else:
+        battlenum=random.randint(0,100)
+        if battlenum>20:
+            print("Oh no! You lost the battle. Try leveling up and coming back later!")
+            losetrack=losetrack+1
+        elif battlenum<20:
+            print(f"You did it! {name}{name2} won the battle and defeated the master!")
+            wintrack=wintrack+1
+#main
+name2="(Charmander)"
+name=input("Welcome to Khalil and Jeremy's Pokemon Prototype! Your character ONLY has 10 DAYS to reach their goal! What do you want to name your starting Charmander?")
+print(f"The name, {name}{name2},is a great choice!")
+level=1
+day=1
+tracker=0
+tracker1=0
+wintrack=0
+losetrack=0
+while day<40:
+    print("------------------------------------------------------")
+    if day==11:
+        print(f"You completed a run of Khalil and Jeremy's Pokemon Prototype! You and {name}{name2} have acheived so much. You won {wintrack} battles and lost {losetrack} battles. Thank you for playing!")
+        break
+    print(f"Today is Day {day}, and {name}{name2} is level {level}. What do you want to do today?")
+    choice=input(f"Do you want to train (write train), display your info (write info), battle a trainer (write battle), challenge that master trainer (write master), or quit the game (write quit)?")
+    if choice=="train" or choice=="Train":
+        train()
+    elif choice=="quit" or choice=="quit":
+        print("Thanks for playing!")
+        break
+    elif choice=="info" or choice=="Info":
+        info()
+    elif choice=="battle" or choice=="Battle":
+        print("------------------------------------------------------")
+        print(f"You approach a trainer and send out {name}{name2} to fight!")
+        time.sleep(2)
+        battle()
+        day=day+1
+        time.sleep(2)
+    elif choice=="master" or choice=="Master":
+        print("------------------------------------------------------")
+        print(f"You approach the master trainer and challenge him to a showdown. He accepts your proposal and prepares for combate. You send out {name}{name2} to fight!")
+        time.sleep(2)
+        boss()
+        time.sleep(2)
+        day=day+1
+    if level==3:
+        if tracker==0:
+            evolve()
+        tracker=tracker+1
+    if level==5:
+        if tracker1==0:
+            evolve()
+        tracker=tracker+1
+
